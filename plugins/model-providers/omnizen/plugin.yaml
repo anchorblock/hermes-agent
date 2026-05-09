@@ -1,0 +1,5 @@
+name: omnizen-provider
+kind: model-provider
+version: 1.0.0
+description: Omnizen AI gateway — one key, every frontier model
+author: ShatilKhan
